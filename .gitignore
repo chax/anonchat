@@ -1,0 +1,4 @@
+chat.db
+.venv
+.claude
+__pycache__
